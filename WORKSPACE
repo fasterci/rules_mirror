@@ -56,9 +56,9 @@ http_archive(
 
 http_archive(
     name = "aspect_bazel_lib",
-    sha256 = "6d758a8f646ecee7a3e294fbe4386daafbe0e5966723009c290d493f227c390b",
-    strip_prefix = "bazel-lib-2.7.7",
-    url = "https://github.com/aspect-build/bazel-lib/releases/download/v2.7.7/bazel-lib-v2.7.7.tar.gz",
+    sha256 = "c45504777efee45d27508b43570f812f0b83d28318560d69028d05b462919333",
+    strip_prefix = "bazel-lib-2.22.7",
+    url = "https://github.com/aspect-build/bazel-lib/releases/download/v2.22.7/bazel-lib-v2.22.7.tar.gz",
 )
 
 load("//mirror:repositories.bzl", "rules_mirror_dependencies")
